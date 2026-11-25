@@ -1,3 +1,7 @@
-Procesado: 2026-11-23 23:51
-Ultimo dia disponible en SCVS: 2026-11-19
-Fondos descargados hoy: 92
+Procesado: 2026-11-25 21:19
+Ultimo dia disponible en SCVS: 2026-11-23
+Fondos descargados hoy: 4
+No se pudieron descargar (se conservan sus datos anteriores):
+  0992621524001 FONDO ADMINISTRADO DE INVERSION RENTA PLUS
+  0993370713001 FONDO ADMINISTRADO DE INVERSION VANGUARDIA PREVISION MAS
+  0992346124001 FONDO COLECTIVO DE INVERSIÓN FONDO PAIS ECUADOR
