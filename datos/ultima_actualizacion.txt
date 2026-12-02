@@ -1,2 +1,2 @@
-Procesado: 2026-11-29 20:05
+Procesado: 2026-12-02 10:21
 Ultimo mes disponible en SCVS: 2026-10-31
