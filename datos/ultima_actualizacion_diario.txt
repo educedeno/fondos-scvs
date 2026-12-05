@@ -1,4 +1,4 @@
-Procesado: 2026-12-04 20:30
+Procesado: 2026-12-05 20:03
 Ultimo dia disponible en SCVS: 2026-12-03
 Fondos descargados hoy: 4
 No se pudieron descargar (se conservan sus datos anteriores):
