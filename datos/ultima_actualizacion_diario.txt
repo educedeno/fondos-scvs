@@ -1,5 +1,5 @@
-Procesado: 2026-12-08 23:18
-Ultimo dia disponible en SCVS: 2026-12-07
+Procesado: 2026-12-10 02:37
+Ultimo dia disponible en SCVS: 2026-12-08
 Fondos descargados hoy: 4
 No se pudieron descargar (se conservan sus datos anteriores):
   0992621524001 FONDO ADMINISTRADO DE INVERSION RENTA PLUS
