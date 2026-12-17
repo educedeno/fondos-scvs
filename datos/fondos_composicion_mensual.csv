@@ -27205,12 +27205,26 @@
 0992675632001,2026-11-30,ZION,Papel comercial,Papel Comercial,14706082.1
 0992675632001,2026-11-30,ZION,Pólizas de acumulación,Depósitos Bancarios,4500000.0
 0992675632001,2026-11-30,ZION,Titularizaciones,Titularizaciones,227449.66
+0992713704001,2026-11-30,FIDUCIA,Bonos del Estado,Deuda Pública,6121573.6
+0992713704001,2026-11-30,FIDUCIA,Certificados de inversión,Depósitos Bancarios,11500000.0
+0992713704001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,28701320.5
+0992713704001,2026-11-30,FIDUCIA,Obligaciones,Obligaciones,2305929.75
+0992713704001,2026-11-30,FIDUCIA,Obligaciones convertibles,Obligaciones,3000000.0
+0992713704001,2026-11-30,FIDUCIA,Papel comercial,Papel Comercial,26539874.2
+0992713704001,2026-11-30,FIDUCIA,Pólizas de acumulación,Depósitos Bancarios,4000000.0
+0992713704001,2026-11-30,FIDUCIA,Titularizaciones,Titularizaciones,10955307.66
 0992765682001,2026-11-30,AFPGENESIS,Acciones y participaciones,Renta Variable,2985089.92
 0992765682001,2026-11-30,AFPGENESIS,Bonos del Estado,Deuda Pública,10271792.1
 0992765682001,2026-11-30,AFPGENESIS,Certificados de depósito,Depósitos Bancarios,1100000.0
 0992765682001,2026-11-30,AFPGENESIS,Obligaciones,Obligaciones,4289835.56
 0992765682001,2026-11-30,AFPGENESIS,Papel comercial,Papel Comercial,1562249.17
 0992765682001,2026-11-30,AFPGENESIS,Titularizaciones,Titularizaciones,509875.87
+0992781351001,2026-11-30,FIDUCIA,Certificados de inversión,Depósitos Bancarios,52777276.65
+0992781351001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,96490937.0
+0992781351001,2026-11-30,FIDUCIA,Obligaciones convertibles,Obligaciones,2000000.0
+0992781351001,2026-11-30,FIDUCIA,Papel comercial,Papel Comercial,23613146.27
+0992781351001,2026-11-30,FIDUCIA,Pólizas de acumulación,Depósitos Bancarios,22902675.57
+0992781351001,2026-11-30,FIDUCIA,Titularizaciones,Titularizaciones,18768096.34
 0993251496001,2026-11-30,VANGUARDIA,Acciones y participaciones,Renta Variable,269554.72
 0993251496001,2026-11-30,VANGUARDIA,Bonos del Estado,Deuda Pública,1751633.25
 0993251496001,2026-11-30,VANGUARDIA,Certificados de depósito,Depósitos Bancarios,9076166.67
@@ -27310,8 +27324,26 @@
 0993382095001,2026-11-30,PLUSFONDOS,Papel comercial,Papel Comercial,195957.43
 0993382095001,2026-11-30,PLUSFONDOS,Pólizas de acumulación,Depósitos Bancarios,51181.52
 0993382095001,2026-11-30,PLUSFONDOS,Titularizaciones,Titularizaciones,100329.9
+0993385786001,2026-11-30,GENERATRUST,Bonos del Estado,Deuda Pública,427332.41
+0993385786001,2026-11-30,GENERATRUST,Certificados de depósito,Depósitos Bancarios,1742808.34
+0993385786001,2026-11-30,GENERATRUST,Certificados de inversión,Depósitos Bancarios,211604.28
+0993385786001,2026-11-30,GENERATRUST,Obligaciones,Obligaciones,614826.42
+0993385786001,2026-11-30,GENERATRUST,Papel comercial,Papel Comercial,167774.32
+0993385786001,2026-11-30,GENERATRUST,Pólizas de acumulación,Depósitos Bancarios,951765.27
+0993385786001,2026-11-30,GENERATRUST,Titularizaciones,Titularizaciones,65399.79
 0993386231001,2026-11-30,ADMUNIFONDOS,Obligaciones,Obligaciones,6500.0
 0993386231001,2026-11-30,ADMUNIFONDOS,Papel comercial,Papel Comercial,39223.69
+0993387593001,2026-11-30,GENERATRUST,Bonos del Estado,Deuda Pública,104395.78
+0993387593001,2026-11-30,GENERATRUST,Certificados de depósito,Depósitos Bancarios,198700.99
+0993387593001,2026-11-30,GENERATRUST,Certificados de inversión,Depósitos Bancarios,23208.55
+0993387593001,2026-11-30,GENERATRUST,Papel comercial,Papel Comercial,47427.08
+0993387621001,2026-11-30,GENERATRUST,Bonos del Estado,Deuda Pública,3179038.25
+0993387621001,2026-11-30,GENERATRUST,Certificados de depósito,Depósitos Bancarios,4050000.0
+0993387621001,2026-11-30,GENERATRUST,Certificados de inversión,Depósitos Bancarios,17406.41
+0993387621001,2026-11-30,GENERATRUST,Obligaciones,Obligaciones,4177626.32
+0993387621001,2026-11-30,GENERATRUST,Otros,Otros,296282.62
+0993387621001,2026-11-30,GENERATRUST,Papel comercial,Papel Comercial,1596306.99
+0993387621001,2026-11-30,GENERATRUST,Titularizaciones,Titularizaciones,199529.05
 0993390155001,2026-11-30,AFPGENESIS,Bonos del Estado,Deuda Pública,13757462.86
 0993390155001,2026-11-30,AFPGENESIS,Certificados de depósito,Depósitos Bancarios,3701708.33
 0993390155001,2026-11-30,AFPGENESIS,Obligaciones,Obligaciones,4412666.2
@@ -27416,6 +27448,32 @@
 0993411936001,2026-11-30,AFPGENESIS,Certificados de depósito,Depósitos Bancarios,170358.89
 0993411936001,2026-11-30,AFPGENESIS,Obligaciones,Obligaciones,90942.43
 0993411936001,2026-11-30,AFPGENESIS,Papel comercial,Papel Comercial,242940.04
+1792481058001,2026-11-30,FIDUCIA,Bonos del Estado,Deuda Pública,45112836.19
+1792481058001,2026-11-30,FIDUCIA,Certificados de inversión,Depósitos Bancarios,19498448.8
+1792481058001,2026-11-30,FIDUCIA,Cuotas de fondos colectivos,Renta Variable,8570839.33
+1792481058001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,66681217.65
+1792481058001,2026-11-30,FIDUCIA,Obligaciones,Obligaciones,65601464.84
+1792481058001,2026-11-30,FIDUCIA,Obligaciones convertibles,Obligaciones,2925235.2
+1792481058001,2026-11-30,FIDUCIA,Papel comercial,Papel Comercial,3134611.09
+1792481058001,2026-11-30,FIDUCIA,Pólizas de acumulación,Depósitos Bancarios,2550000.0
+1792481058001,2026-11-30,FIDUCIA,Titularizaciones,Titularizaciones,32408697.43
+1792494745001,2026-11-30,FIDUCIA,Bonos del Estado,Deuda Pública,13149101.41
+1792494745001,2026-11-30,FIDUCIA,Certificados de inversión,Depósitos Bancarios,2000000.0
+1792494745001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,31803285.63
+1792494745001,2026-11-30,FIDUCIA,Obligaciones,Obligaciones,26839469.27
+1792494745001,2026-11-30,FIDUCIA,Obligaciones convertibles,Obligaciones,1674263.32
+1792494745001,2026-11-30,FIDUCIA,Papel comercial,Papel Comercial,26708617.54
+1792494745001,2026-11-30,FIDUCIA,Pólizas de acumulación,Depósitos Bancarios,400000.0
+1792494745001,2026-11-30,FIDUCIA,Titularizaciones,Titularizaciones,17265082.26
+1792641632001,2026-11-30,FIDUCIA,Bonos del Estado,Deuda Pública,10693895.57
+1792641632001,2026-11-30,FIDUCIA,Certificados de inversión,Depósitos Bancarios,4000000.0
+1792641632001,2026-11-30,FIDUCIA,Cuotas de fondos colectivos,Renta Variable,3097647.46
+1792641632001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,27604437.12
+1792641632001,2026-11-30,FIDUCIA,Obligaciones,Obligaciones,23742960.27
+1792641632001,2026-11-30,FIDUCIA,Obligaciones convertibles,Obligaciones,2822764.27
+1792641632001,2026-11-30,FIDUCIA,Papel comercial,Papel Comercial,15051927.39
+1792641632001,2026-11-30,FIDUCIA,Pólizas de acumulación,Depósitos Bancarios,2600000.0
+1792641632001,2026-11-30,FIDUCIA,Titularizaciones,Titularizaciones,15806878.72
 1792818818001,2026-11-30,ANEFI,Avales,Depósitos Bancarios,5532990.64
 1792818818001,2026-11-30,ANEFI,Certificados de depósito,Depósitos Bancarios,49523887.09
 1792818818001,2026-11-30,ANEFI,Certificados de inversión,Depósitos Bancarios,11689999.82
@@ -27433,6 +27491,14 @@
 1792970865001,2026-11-30,ANEFI,Papel comercial,Papel Comercial,27285235.61
 1792970865001,2026-11-30,ANEFI,Pólizas de acumulación,Depósitos Bancarios,1112270.84
 1792970865001,2026-11-30,ANEFI,Titularizaciones,Titularizaciones,3502632.73
+1792977614001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,763000.0
+1793095968001,2026-11-30,FIDUCIA,Bonos del Estado,Deuda Pública,1947944.82
+1793095968001,2026-11-30,FIDUCIA,Certificados de inversión,Depósitos Bancarios,1000000.0
+1793095968001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,7600000.0
+1793095968001,2026-11-30,FIDUCIA,Obligaciones,Obligaciones,4601567.54
+1793095968001,2026-11-30,FIDUCIA,Obligaciones convertibles,Obligaciones,614024.43
+1793095968001,2026-11-30,FIDUCIA,Pólizas de acumulación,Depósitos Bancarios,200000.0
+1793095968001,2026-11-30,FIDUCIA,Titularizaciones,Titularizaciones,246940.82
 1793109470001,2026-11-30,FIDUTLAN,Bonos del Estado,Deuda Pública,22215145.96
 1793109470001,2026-11-30,FIDUTLAN,Certificados de depósito,Depósitos Bancarios,11590000.0
 1793109470001,2026-11-30,FIDUTLAN,Obligaciones,Obligaciones,6517225.53
@@ -27455,10 +27521,31 @@
 1793197593001,2026-11-30,ANEFI,Obligaciones,Obligaciones,27882895.74
 1793197593001,2026-11-30,ANEFI,Papel comercial,Papel Comercial,2951479.49
 1793197593001,2026-11-30,ANEFI,Titularizaciones,Titularizaciones,16413996.79
+1793202106001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,720000.0
+1793207621001,2026-11-30,FIDUCIA,Certificados de inversión,Depósitos Bancarios,400000.0
+1793207621001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,2050000.0
+1793207621001,2026-11-30,FIDUCIA,Pólizas de acumulación,Depósitos Bancarios,500000.0
+1793211180001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,3103800.0
 1793212261001,2026-11-30,FIDUTLAN,Bonos del Estado,Deuda Pública,1146073.69
 1793212261001,2026-11-30,FIDUTLAN,Certificados de depósito,Depósitos Bancarios,2400000.0
 1793212261001,2026-11-30,FIDUTLAN,Obligaciones,Obligaciones,1594126.11
+1793213647001,2026-11-30,FIDUCIA,Bonos del Estado,Deuda Pública,14121190.53
+1793213647001,2026-11-30,FIDUCIA,Certificados de inversión,Depósitos Bancarios,8600000.0
+1793213647001,2026-11-30,FIDUCIA,Cuotas de fondos colectivos,Renta Variable,4041059.62
+1793213647001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,36280227.35
+1793213647001,2026-11-30,FIDUCIA,Obligaciones,Obligaciones,45759463.94
+1793213647001,2026-11-30,FIDUCIA,Obligaciones convertibles,Obligaciones,5704497.25
+1793213647001,2026-11-30,FIDUCIA,Papel comercial,Papel Comercial,3642771.37
+1793213647001,2026-11-30,FIDUCIA,Pólizas de acumulación,Depósitos Bancarios,250000.0
+1793213647001,2026-11-30,FIDUCIA,Titularizaciones,Titularizaciones,27237031.31
 1793216192001,2026-11-30,FIDUTLAN,Bonos del Estado,Deuda Pública,14784323.41
 1793216192001,2026-11-30,FIDUTLAN,Certificados de depósito,Depósitos Bancarios,5699997.79
 1793216192001,2026-11-30,FIDUTLAN,Obligaciones,Obligaciones,4739476.47
 1793216192001,2026-11-30,FIDUTLAN,Papel comercial,Papel Comercial,2240412.32
+1793221989001,2026-11-30,FIDUCIA,Bonos del Estado,Deuda Pública,4066011.8
+1793221989001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,200000.0
+1793221989001,2026-11-30,FIDUCIA,Obligaciones,Obligaciones,29084113.71
+1793221989001,2026-11-30,FIDUCIA,Obligaciones convertibles,Obligaciones,4078928.01
+1793221989001,2026-11-30,FIDUCIA,Titularizaciones,Titularizaciones,4783509.75
+1793231311001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,25000.0
+1793234404001,2026-11-30,FIDUCIA,Depósitos a plazo,Depósitos Bancarios,518347.62
